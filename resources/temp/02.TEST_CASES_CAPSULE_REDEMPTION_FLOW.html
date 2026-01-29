@@ -1,0 +1,524 @@
+<!DOCTYPE html><html><head>
+      <title>TEST_CASES_CAPSULE_REDEMPTION_FLOW</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\acer\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.20\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      <div>
+<h1 id="test-cases---capsule-redemption-flow">Test Cases - Capsule Redemption Flow </h1>
+<h2 id="flow-overview">Flow Overview </h2>
+<ol>
+<li><strong>Customer Subscription Info API</strong> - Verify customer profile and available credits</li>
+<li><strong>Customer Subscription Points Redemption API</strong> - Deduct credits for capsule purchase</li>
+</ol>
+<h2 id="prerequisites">Prerequisites </h2>
+<ul>
+<li>Valid Magento API credentials configured</li>
+<li>Test customer accounts with active subscriptions</li>
+<li>Sufficient subscription credits in test accounts</li>
+<li>Access to thirdparty_transaction_log table</li>
+<li>Email notification system configured</li>
+</ul>
+<hr>
+<h2 id="test-cases">Test Cases </h2>
+<table>
+<thead>
+<tr>
+<th>Test Case #</th>
+<th>Test Case</th>
+<th>Description</th>
+<th>Execution Steps</th>
+<th>Sample Request Body</th>
+<th>API Call</th>
+<th>Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CR-001</strong></td>
+<td><strong>Successful Redemption - Sufficient Credits</strong></td>
+<td>Verify complete flow for redemption with adequate credits</td>
+<td>1. Call Subscription Info API to check credits<br>2. Verify customer has sufficient credits (e.g., 2000)<br>3. Customer selects capsules on POS (worth 500 credits)<br>4. Call Redemption API with credit amount<br>5. Verify redemption success<br>6. Verify remaining credits deducted<br>7. Check logs for both API calls</td>
+<td><strong>Step 1 (Validate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "customer@test.com",&lt;br&gt;  "mobile_number": "9173001234"&lt;br&gt;}&lt;br&gt;</code><br><strong>Step 4 (Redeem):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid123_INV001"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code><br><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Step 1 Response:</strong><br>- HTTP 200<br>- customer_id: 34<br>- plan_id: 110<br>- sub_available_credits: 2000.0<br><br><strong>Step 4 Response:</strong><br>- HTTP 200<br>- status_response: "success"<br>- transaction_id: 809<br>- amount: 500.0<br>- type: "negative"<br><br><strong>Logs:</strong><br>- 2 records created<br>- Both status = 1<br>- operation_type: VALIDATE, REDEEM<br>- Linked by transaction_reference</td>
+</tr>
+<tr>
+<td><strong>CR-002</strong></td>
+<td><strong>Insufficient Credits</strong></td>
+<td>Verify error handling when customer lacks sufficient credits</td>
+<td>1. Call Subscription Info API<br>2. Verify current credits (e.g., 100)<br>3. Attempt redemption for higher amount (e.g., 500)<br>4. Verify error response<br>5. Check logs</td>
+<td><strong>Step 3 (Redeem):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid456_INV002"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 400/200<br>- status_response: "error"<br>- message: "Insufficient subscription credits"<br><br><strong>Logs:</strong><br>- REDEEM: status = 0<br>- external_error_message: "Insufficient subscription credits"</td>
+</tr>
+<tr>
+<td><strong>CR-003</strong></td>
+<td><strong>Redemption Without Prior Validation</strong></td>
+<td>Verify redemption succeeds without calling validation API first</td>
+<td>1. Directly call Redemption API (skip validation)<br>2. Verify redemption processes if data is valid<br>3. Check logs</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid789_INV003"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 200<br>- status_response: "success"<br><br><strong>Logs:</strong><br>- 1 record (REDEEM only)<br>- No VALIDATE record created</td>
+</tr>
+<tr>
+<td><strong>CR-004</strong></td>
+<td><strong>Redemption With Email Validation</strong></td>
+<td>Verify pre-validation flow when email/mobile provided</td>
+<td>1. Call Redemption API with email in request<br>2. System auto-validates customer first<br>3. Cross-checks customer_id and plan_id<br>4. If match, proceeds to redeem<br>5. Check logs for linked validation</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "CustomerId": 34,&lt;br&gt;  "PlanId": 110,&lt;br&gt;  "Email": "customer@test.com",&lt;br&gt;  "CreditAmount": 500.0,&lt;br&gt;  "TransactionReference": "uuid999_INV004"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1 (auto):</strong> <code>POST /rest/V1/customer/subscription</code><br><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Validation Response:</strong><br>- customer_id: 34 (matches)<br>- plan_id: 110 (matches)<br><br><strong>Redemption Response:</strong><br>- status_response: "success"<br><br><strong>Logs:</strong><br>- 2 records linked<br>- VALIDATE log remark: "REDEEM_PRE_VALIDATION"<br>- Both logs have same transaction_reference</td>
+</tr>
+<tr>
+<td><strong>CR-005</strong></td>
+<td><strong>Customer ID Mismatch During Validation</strong></td>
+<td>Verify error when validation returns different customer_id</td>
+<td>1. Call Redemption API with email<br>2. Validation returns different customer_id<br>3. Verify error and no redemption attempted<br>4. Check logs</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "CustomerId": 34,&lt;br&gt;  "PlanId": 110,&lt;br&gt;  "Email": "different@test.com",&lt;br&gt;  "CreditAmount": 500.0,&lt;br&gt;  "TransactionReference": "uuid111_INV005"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1 (auto):</strong> <code>POST /rest/V1/customer/subscription</code><br><strong>API 3:</strong> NOT CALLED</td>
+<td><strong>Response:</strong><br>- IsSuccess: false<br>- Message: "Customer verification failed: Customer ID does not match"<br><br><strong>Logs:</strong><br>- 1 record (VALIDATE only)<br>- status = 1<br>- remark: "Customer ID mismatch: Expected 34, but validation returned 42 [VALIDATION_FAILED]"</td>
+</tr>
+<tr>
+<td><strong>CR-006</strong></td>
+<td><strong>Plan ID Mismatch During Validation</strong></td>
+<td>Verify error when validation returns different plan_id</td>
+<td>1. Call Redemption API with email<br>2. Validation returns different plan_id<br>3. Verify error and no redemption<br>4. Check logs</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "CustomerId": 34,&lt;br&gt;  "PlanId": 110,&lt;br&gt;  "Email": "customer@test.com",&lt;br&gt;  "CreditAmount": 500.0,&lt;br&gt;  "TransactionReference": "uuid222_INV006"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1 (auto):</strong> <code>POST /rest/V1/customer/subscription</code><br><strong>API 3:</strong> NOT CALLED</td>
+<td><strong>Response:</strong><br>- IsSuccess: false<br>- Message: "Plan verification failed: Plan ID does not match customer's subscription"<br><br><strong>Logs:</strong><br>- 1 record (VALIDATE only)<br>- remark: "Plan ID mismatch: Expected 110, but customer has plan 111 [PLAN_MISMATCH]"</td>
+</tr>
+<tr>
+<td><strong>CR-007</strong></td>
+<td><strong>Customer Has No Active Subscription</strong></td>
+<td>Verify error when customer plan_id = 0 or null</td>
+<td>1. Call Redemption API with email of non-subscribed customer<br>2. Validation shows no active plan<br>3. Verify error and no redemption<br>4. Check logs</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "CustomerId": 50,&lt;br&gt;  "PlanId": 0,&lt;br&gt;  "Email": "noplan@test.com",&lt;br&gt;  "CreditAmount": 500.0,&lt;br&gt;  "TransactionReference": "uuid333_INV007"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1 (auto):</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Response:</strong><br>- IsSuccess: false<br>- Message: "Customer does not have an active subscription"<br><br><strong>Logs:</strong><br>- VALIDATE: status = 1<br>- remark: "Customer does not have an active subscription [NO_ACTIVE_PLAN]"</td>
+</tr>
+<tr>
+<td><strong>CR-008</strong></td>
+<td><strong>Idempotency - Duplicate Transaction Reference</strong></td>
+<td>Verify system prevents duplicate redemption for same transaction_reference</td>
+<td>1. Complete successful redemption (transaction_reference: "uuid_INV100")<br>2. Immediately retry same request (simulating network timeout retry)<br>3. Verify cached response returned<br>4. Verify no duplicate Magento API call<br>5. Check logs</td>
+<td><strong>Request (repeated):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid_INV100"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- Same response as first call<br>- Credits NOT deducted again<br><br><strong>Logs:</strong><br>- Original log found by transaction_reference + invoice_number<br>- Original log remark appended: "DUPLICATE_ATTEMPT: 2025-12-10 10:30:00"<br>- No new log created<br>- Response time: ~50ms (cached)</td>
+</tr>
+<tr>
+<td><strong>CR-009</strong></td>
+<td><strong>Transaction Reference Splitting</strong></td>
+<td>Verify transaction_reference correctly split into UUID and invoice parts</td>
+<td>1. Call Redemption API with format "uuid_INV001"<br>2. Check log table<br>3. Verify splitting into separate columns</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "a1b2c3d4_INV001"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Logs:</strong><br>- transaction_reference: "a1b2c3d4"<br>- invoice_number: "INV001"<br>- Correctly split at last underscore</td>
+</tr>
+<tr>
+<td><strong>CR-010</strong></td>
+<td><strong>Transaction Reference Without Underscore</strong></td>
+<td>Verify handling when transaction_reference has no underscore</td>
+<td>1. Call Redemption API with simple invoice number<br>2. Check log splitting</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "INV001"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Logs:</strong><br>- transaction_reference: null/empty<br>- invoice_number: "INV001"<br>- Entire string used as invoice_number</td>
+</tr>
+<tr>
+<td><strong>CR-011</strong></td>
+<td><strong>Multiple Underscores in Transaction Reference</strong></td>
+<td>Verify splitting at LAST underscore</td>
+<td>1. Call Redemption API with complex reference<br>2. Check log splitting</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "abc_def_ghi_INV001"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Logs:</strong><br>- transaction_reference: "abc_def_ghi"<br>- invoice_number: "INV001"<br>- Split at LAST underscore</td>
+</tr>
+<tr>
+<td><strong>CR-012</strong></td>
+<td><strong>Invalid Customer ID</strong></td>
+<td>Verify error handling for non-existent customer_id</td>
+<td>1. Call Redemption API with invalid customer_id<br>2. Verify error response<br>3. Check logs</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 99999,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid444_INV008"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 404/200<br>- status_response: "error"<br>- message: "Customer not found"<br><br><strong>Logs:</strong><br>- status = 0<br>- external_error_message: "Customer not found"</td>
+</tr>
+<tr>
+<td><strong>CR-013</strong></td>
+<td><strong>Invalid Plan ID</strong></td>
+<td>Verify error handling for non-existent plan_id</td>
+<td>1. Call Redemption API with invalid plan_id<br>2. Verify error response<br>3. Check logs</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 99999,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid555_INV009"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- status_response: "error"<br>- message: "Invalid plan"<br><br><strong>Logs:</strong><br>- status = 0<br>- external_error_message: "Invalid plan"</td>
+</tr>
+<tr>
+<td><strong>CR-014</strong></td>
+<td><strong>Zero Credits Redemption</strong></td>
+<td>Verify validation for credits_amount = 0</td>
+<td>1. Call Redemption API with credits_amount = 0<br>2. Verify validation error</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 0.0,&lt;br&gt;  "transaction_reference": "uuid666_INV010"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 400<br>- Message: "VALID CREDIT AMOUNT IS REQUIRED"<br><br><strong>Validation Error:</strong> Before API call</td>
+</tr>
+<tr>
+<td><strong>CR-015</strong></td>
+<td><strong>Negative Credits Redemption</strong></td>
+<td>Verify validation for negative credits_amount</td>
+<td>1. Call Redemption API with negative amount<br>2. Verify validation error</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": -500.0,&lt;br&gt;  "transaction_reference": "uuid777_INV011"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 400<br>- Message: "VALID CREDIT AMOUNT IS REQUIRED"<br><br><strong>Validation Error:</strong> Before API call</td>
+</tr>
+<tr>
+<td><strong>CR-016</strong></td>
+<td><strong>Missing Transaction Reference</strong></td>
+<td>Verify validation when transaction_reference is null/empty</td>
+<td>1. Call Redemption API without transaction_reference<br>2. Verify validation error</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": ""&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 400<br>- Message: "TRANSACTION REFERENCE IS REQUIRED"<br><br><strong>Validation Error:</strong> Before API call</td>
+</tr>
+<tr>
+<td><strong>CR-017</strong></td>
+<td><strong>Authentication Error - Invalid Token</strong></td>
+<td>Verify handling when Magento API token is invalid</td>
+<td>1. Invalidate API token<br>2. Call Redemption API<br>3. Verify 401 error handling<br>4. Check error email sent</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid888_INV012"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- HTTP 401<br>- message: "The consumer isn't authorized to access %resources."<br><br><strong>Logs:</strong><br>- status = 0<br>- http_response_code: 401<br><br><strong>Email:</strong><br>- Error notification sent</td>
+</tr>
+<tr>
+<td><strong>CR-018</strong></td>
+<td><strong>Network Timeout During Redemption</strong></td>
+<td>Verify timeout handling and idempotency protection</td>
+<td>1. Call Redemption API<br>2. Simulate network timeout (no response)<br>3. POS retries same request<br>4. Verify idempotency prevents double deduction<br>5. Check logs</td>
+<td><strong>Request (same twice):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid999_INV013"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>First Call:</strong><br>- Times out, but may succeed on Magento<br><br><strong>Second Call:</strong><br>- Idempotency check finds existing success<br>- Returns cached response<br><br><strong>Result:</strong> Credits deducted only once</td>
+</tr>
+<tr>
+<td><strong>CR-019</strong></td>
+<td><strong>Transaction Log - All Fields Populated</strong></td>
+<td>Verify all redemption fields logged correctly</td>
+<td>1. Complete successful redemption<br>2. Query thirdparty_transaction_log<br>3. Verify all fields populated</td>
+<td>N/A</td>
+<td><strong>API 3</strong></td>
+<td><strong>Log Fields Verified:</strong><br>- app_type: "NESPRESSO_MAGENTO"<br>- operation_type: "REDEEM"<br>- subtype: Full job name<br>- status: 1<br>- transaction_reference: UUID part<br>- invoice_number: Invoice part<br>- request: JSON string<br>- response: JSON string<br>- external_customer_id: Magento customer_id<br>- points_redeemed: 500.0<br>- credits_amount: 500.0<br>- customer_point_balance_start: 2000.0 (from validation)</td>
+</tr>
+<tr>
+<td><strong>CR-020</strong></td>
+<td><strong>Error Email - Redemption Failed</strong></td>
+<td>Verify error email sent when redemption fails</td>
+<td>1. Force redemption to fail (insufficient credits)<br>2. Verify error email sent with details<br>3. Check email content</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 5000.0,&lt;br&gt;  "transaction_reference": "uuid_INV014"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Email Sent:</strong><br>- Subject: "NESPRESSO_MAGENTO_REDEEM_SUBSCRIPTION_POINTS [FAILED] Reference: INV014_uuid"<br>- Body includes:<br>  - Timestamp<br>  - Request JSON<br>  - Response JSON with error<br>  - Invoice info<br>- Recipients: <a href="mailto:errors@eleos.com">errors@eleos.com</a>, nespresso team</td>
+</tr>
+<tr>
+<td><strong>CR-021</strong></td>
+<td><strong>Concurrent Redemption Attempts</strong></td>
+<td>Verify handling of simultaneous redemption requests</td>
+<td>1. Create 2 simultaneous requests with same transaction_reference<br>2. Verify only one succeeds<br>3. Second gets cached response<br>4. Check logs</td>
+<td><strong>Concurrent Requests:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 500.0,&lt;br&gt;  "transaction_reference": "uuid_concurrent_INV015"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3 (2 simultaneous calls)</strong></td>
+<td><strong>Result:</strong><br>- First request: Processes and succeeds<br>- Second request: Gets cached response<br>- Credits deducted only once<br><br><strong>Logs:</strong><br>- Single log created<br>- Remark shows duplicate attempt</td>
+</tr>
+<tr>
+<td><strong>CR-022</strong></td>
+<td><strong>Large Credit Amount</strong></td>
+<td>Verify handling of very large credit amounts</td>
+<td>1. Call Redemption API with large amount<br>2. Verify proper handling (success or insufficient credits)</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 999999.99,&lt;br&gt;  "transaction_reference": "uuid_large_INV016"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- If sufficient: Success<br>- If insufficient: Error message<br><br><strong>Verification:</strong><br>- Double values handled correctly<br>- No overflow errors</td>
+</tr>
+<tr>
+<td><strong>CR-023</strong></td>
+<td><strong>Decimal Credit Amount</strong></td>
+<td>Verify handling of decimal credit amounts</td>
+<td>1. Call Redemption API with decimal amount<br>2. Verify precise handling</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "plan_id": 110,&lt;br&gt;  "credits_amount": 123.45,&lt;br&gt;  "transaction_reference": "uuid_decimal_INV017"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- Success<br>- amount: 123.45 (preserved precision)<br><br><strong>Logs:</strong><br>- credits_amount: 123.45<br>- No rounding errors</td>
+</tr>
+<tr>
+<td><strong>CR-024</strong></td>
+<td><strong>Mock Mode - Redemption Success</strong></td>
+<td>Verify mock mode returns test data without calling Magento</td>
+<td>1. Enable mock mode in configuration<br>2. Call Redemption API<br>3. Verify mock success returned instantly<br>4. Check log shows MOCK_MODE</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 1024,&lt;br&gt;  "plan_id": 2001,&lt;br&gt;  "credits_amount": 10.0,&lt;br&gt;  "transaction_reference": "MOCK_TXN_001"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- status_response: "success"<br>- transaction_id: 809<br>- Mock data returned<br><br><strong>Logs:</strong><br>- app_type: "NESPRESSO_MAGENTO_MOCK"<br>- status: 1<br>- external_param1: "MOCK_MODE"</td>
+</tr>
+<tr>
+<td><strong>CR-025</strong></td>
+<td><strong>Mock Mode - Insufficient Credits</strong></td>
+<td>Verify mock mode can simulate failure scenarios</td>
+<td>1. Enable mock mode<br>2. Configure mock to return insufficient credits error<br>3. Call Redemption API<br>4. Verify mock error returned</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 1024,&lt;br&gt;  "plan_id": 2001,&lt;br&gt;  "credits_amount": 99999.0,&lt;br&gt;  "transaction_reference": "MOCK_TXN_002"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 3:</strong> <code>POST /rest/V1/customer/wallet/transactions</code></td>
+<td><strong>Response:</strong><br>- status_response: "error"<br>- message: "Insufficient credits" (mock)<br><br><strong>Logs:</strong><br>- app_type: "NESPRESSO_MAGENTO_MOCK"<br>- status: 0</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="additional-verification-points">Additional Verification Points </h2>
+<h3 id="log-verification-checklist">Log Verification Checklist </h3>
+<p>For each test case, verify the following in <code>thirdparty_transaction_log</code>:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Record created with correct <code>app_type</code> (NESPRESSO_MAGENTO)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Correct <code>operation_type</code> (VALIDATE/REDEEM)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>subtype</code> contains full job name</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>status</code> reflects success (1) or failure (0)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>request</code> field contains complete JSON request</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>response</code> field contains complete JSON response</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>transaction_reference</code> contains UUID part only</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>invoice_number</code> contains invoice part only</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>credits_amount</code> and <code>points_redeemed</code> populated</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>customer_point_balance_start</code> from validation API (if validation occurred)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> For validation: <code>external_subscription_id</code> = plan_id</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> For failures: <code>external_error_message</code> populated</li>
+</ul>
+<h3 id="idempotency-verification-checklist">Idempotency Verification Checklist </h3>
+<p>For duplicate transaction tests:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Original log found by transaction_reference + invoice_number</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Original log <code>status</code> = 1 (success)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Original log <code>remark</code> appended with "DUPLICATE_ATTEMPT: timestamp"</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Same response returned to client</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Response time significantly faster (~50ms vs ~2000ms)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> No new Magento API call made</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Credits deducted only once</li>
+</ul>
+<h3 id="error-email-verification-checklist">Error Email Verification Checklist </h3>
+<p>For failure test cases:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Email sent only when redemption fails (not validation)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Subject contains operation type and reference</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Body contains timestamp</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Body contains complete request JSON</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Body contains complete response JSON with error</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Body contains invoice number and UUID</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Sent to correct recipients</li>
+</ul>
+<h3 id="validation-pre-check-verification">Validation Pre-Check Verification </h3>
+<p>For redemption with email/mobile:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Validation API automatically called first</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Validation log created with remark "REDEEM_PRE_VALIDATION"</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Validation and redemption logs linked by transaction_reference</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> customer_id and plan_id cross-checked</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Redemption only attempted if validation passes</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Clear error messages for mismatches</li>
+</ul>
+<hr>
+<h2 id="test-data-requirements">Test Data Requirements </h2>
+<h3 id="test-customers">Test Customers </h3>
+<table>
+<thead>
+<tr>
+<th>Customer Email</th>
+<th>Magento customer_id</th>
+<th>Plan ID</th>
+<th>Available Credits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="mailto:customer@test.com">customer@test.com</a></td>
+<td>34</td>
+<td>110</td>
+<td>2000.0</td>
+</tr>
+<tr>
+<td><a href="mailto:lowcredits@test.com">lowcredits@test.com</a></td>
+<td>42</td>
+<td>111</td>
+<td>100.0</td>
+</tr>
+<tr>
+<td><a href="mailto:noplan@test.com">noplan@test.com</a></td>
+<td>50</td>
+<td>0</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td><a href="mailto:different@test.com">different@test.com</a></td>
+<td>55</td>
+<td>112</td>
+<td>1500.0</td>
+</tr>
+</tbody>
+</table>
+<h3 id="test-scenarios-by-credit-amount">Test Scenarios by Credit Amount </h3>
+<table>
+<thead>
+<tr>
+<th>Credits Required</th>
+<th>Customer Credits</th>
+<th>Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>500.0</td>
+<td>2000.0</td>
+<td>Success</td>
+</tr>
+<tr>
+<td>500.0</td>
+<td>100.0</td>
+<td>Insufficient credits error</td>
+</tr>
+<tr>
+<td>123.45</td>
+<td>2000.0</td>
+<td>Success (decimal)</td>
+</tr>
+<tr>
+<td>0.0</td>
+<td>2000.0</td>
+<td>Validation error</td>
+</tr>
+<tr>
+<td>-500.0</td>
+<td>2000.0</td>
+<td>Validation error</td>
+</tr>
+<tr>
+<td>999999.99</td>
+<td>2000.0</td>
+<td>Insufficient credits error</td>
+</tr>
+</tbody>
+</table>
+<h3 id="test-transaction-references">Test Transaction References </h3>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>transaction_reference</th>
+<th>invoice_number</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard</td>
+<td>"a1b2c3d4"</td>
+<td>"INV001"</td>
+<td>Split from "a1b2c3d4_INV001"</td>
+</tr>
+<tr>
+<td>No underscore</td>
+<td>null/empty</td>
+<td>"INV001"</td>
+<td>From "INV001"</td>
+</tr>
+<tr>
+<td>Multiple underscores</td>
+<td>"abc_def_ghi"</td>
+<td>"INV001"</td>
+<td>From "abc_def_ghi_INV001"</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="environment-setup">Environment Setup </h2>
+<h3 id="prerequisites-1">Prerequisites </h3>
+<ol>
+<li>
+<p><strong>Magento Configuration</strong></p>
+<ul>
+<li>API URL configured</li>
+<li>Valid API token</li>
+<li>Test customers with active subscriptions</li>
+<li>Test customers with varying credit balances</li>
+</ul>
+</li>
+<li>
+<p><strong>Database</strong></p>
+<ul>
+<li><code>thirdparty_transaction_log</code> table</li>
+<li>Indexes on transaction_reference, invoice_number for idempotency checks</li>
+</ul>
+</li>
+<li>
+<p><strong>Email Configuration</strong></p>
+<ul>
+<li>SMTP settings configured</li>
+<li>Recipient list configured</li>
+<li>Test email sending works</li>
+</ul>
+</li>
+<li>
+<p><strong>Mock Mode</strong></p>
+<ul>
+<li>Mock mode flag in configuration</li>
+<li>Mock data handler with various scenarios</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="test-execution-notes">Test Execution Notes </h2>
+<h3 id="test-order">Test Order </h3>
+<ol>
+<li>Run happy path tests first (CR-001, CR-003)</li>
+<li>Run validation pre-check tests (CR-004 to CR-007)</li>
+<li>Run idempotency tests (CR-008 to CR-011)</li>
+<li>Run error validation tests (CR-012 to CR-016)</li>
+<li>Run network/auth error tests (CR-017 to CR-018)</li>
+<li>Run logging tests (CR-019 to CR-020)</li>
+<li>Run edge case tests (CR-021 to CR-023)</li>
+<li>Run mock mode tests (CR-024 to CR-025)</li>
+</ol>
+<h3 id="performance-testing">Performance Testing </h3>
+<ul>
+<li><strong>Idempotency Check Speed</strong>: Should return cached response in &lt;100ms</li>
+<li><strong>Normal Redemption</strong>: Should complete in &lt;2000ms</li>
+<li><strong>Concurrent Requests</strong>: Should handle properly without double deduction</li>
+</ul>
+<h3 id="known-issues--edge-cases">Known Issues / Edge Cases </h3>
+<ul>
+<li>Idempotency relies on unique transaction_reference + invoice_number combination</li>
+<li>Network timeouts during first call may still result in successful redemption on Magento</li>
+<li>Concurrent requests with same reference require database-level locking or idempotency check</li>
+</ul>
+<h3 id="integration-points">Integration Points </h3>
+<ul>
+<li>POS must generate unique transaction_reference for each transaction</li>
+<li>transaction_reference format should be: "{UUID}_{InvoiceNumber}"</li>
+<li>POS should retry on timeout with SAME transaction_reference</li>
+<li>Email notifications are async and should not block response</li>
+</ul>
+</div>
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

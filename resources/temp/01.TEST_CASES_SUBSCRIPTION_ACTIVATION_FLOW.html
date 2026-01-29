@@ -1,0 +1,436 @@
+<!DOCTYPE html><html><head>
+      <title>TEST_CASES_SUBSCRIPTION_ACTIVATION_FLOW</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\acer\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.20\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      <div>
+<h1 id="test-cases---subscription-activation-flow">Test Cases - Subscription Activation Flow </h1>
+<h2 id="flow-overview">Flow Overview </h2>
+<ol>
+<li><strong>Customer Subscription Info API</strong> - Check for existing subscription</li>
+<li><strong>Customer Subscription Activation API</strong> - Activate new subscription if none exists</li>
+</ol>
+<h2 id="prerequisites">Prerequisites </h2>
+<ul>
+<li>Valid Magento API credentials configured</li>
+<li>Test customer accounts in Magento</li>
+<li>Valid subscription product SKUs</li>
+<li>Access to thirdparty_transaction_log table</li>
+<li>Email notification system configured</li>
+</ul>
+<hr>
+<h2 id="test-cases">Test Cases </h2>
+<table>
+<thead>
+<tr>
+<th>Test Case #</th>
+<th>Test Case</th>
+<th>Description</th>
+<th>Execution Steps</th>
+<th>Sample Request Body</th>
+<th>API Call</th>
+<th>Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SA-001</strong></td>
+<td><strong>Successful Subscription Activation - New Customer</strong></td>
+<td>Verify complete flow for customer with no existing subscription</td>
+<td>1. Call Subscription Info API with customer email<br>2. Verify response shows no active plan (plan_id = 0)<br>3. Process payment on POS<br>4. Call Activation API with customer_id and product details<br>5. Verify response status = success<br>6. Check thirdparty_transaction_log for both API calls</td>
+<td><strong>Step 1 (Validate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "newcustomer@test.com",&lt;br&gt;  "mobile_number": "9173001234"&lt;br&gt;}&lt;br&gt;</code><br><strong>Step 4 (Activate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "warehouse_code": "WBOT01",&lt;br&gt;  "product_subscription": {&lt;br&gt;    "sku": "SUBMAC00026",&lt;br&gt;    "qty": 1,&lt;br&gt;    "super_attribute": {}&lt;br&gt;  }&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code><br><strong>API 2:</strong> <code>POST /rest/V1/order/pos</code></td>
+<td><strong>Step 1 Response:</strong><br>- HTTP 200<br>- customer_id: 34<br>- plan_id: 0<br>- sub_available_credits: 0<br><br><strong>Step 4 Response:</strong><br>- HTTP 200<br>- status: "success"<br>- plan_id: 110<br><br><strong>Logs:</strong><br>- 2 records in thirdparty_transaction_log<br>- Both status = 1<br>- operation_type: VALIDATE, ACTIVATE<br>- Linked by transaction_reference</td>
+</tr>
+<tr>
+<td><strong>SA-002</strong></td>
+<td><strong>Customer Already Has Active Subscription</strong></td>
+<td>Verify system prevents duplicate subscription activation</td>
+<td>1. Call Subscription Info API with customer email<br>2. Verify response shows active plan (plan_id &gt; 0)<br>3. Display message to POS: "Customer already subscribed"<br>4. DO NOT call Activation API<br>5. Check log shows only validation call</td>
+<td><strong>Step 1 (Validate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "existing@test.com",&lt;br&gt;  "mobile_number": "9173005678"&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Step 1 Response:</strong><br>- HTTP 200<br>- customer_id: 42<br>- plan_id: 110<br>- sub_available_credits: 2000.0<br><br><strong>Logs:</strong><br>- 1 record (VALIDATE only)<br>- status = 1<br>- remark: "Customer already has active subscription (plan_id=110)"</td>
+</tr>
+<tr>
+<td><strong>SA-003</strong></td>
+<td><strong>Invalid Customer - Not Found in Magento</strong></td>
+<td>Verify handling when customer doesn't exist in Magento</td>
+<td>1. Call Subscription Info API with non-existent email<br>2. Verify response indicates customer not found<br>3. Display error to POS<br>4. Check log records failure</td>
+<td><strong>Step 1 (Validate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "nonexistent@test.com",&lt;br&gt;  "mobile_number": ""&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Response:</strong><br>- HTTP 404/200<br>- isSuccess: false<br>- message: "Customer not found"<br><br><strong>Logs:</strong><br>- 1 record (VALIDATE)<br>- status = 0<br>- external_error_message: "Customer not found"</td>
+</tr>
+<tr>
+<td><strong>SA-004</strong></td>
+<td><strong>Invalid Product SKU</strong></td>
+<td>Verify handling when subscription product doesn't exist</td>
+<td>1. Call Subscription Info API (success)<br>2. Call Activation API with invalid SKU<br>3. Verify error response<br>4. Check logs record failure</td>
+<td><strong>Step 2 (Activate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "warehouse_code": "WBOT01",&lt;br&gt;  "product_subscription": {&lt;br&gt;    "sku": "INVALID_SKU",&lt;br&gt;    "qty": 1,&lt;br&gt;    "super_attribute": {}&lt;br&gt;  }&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 2:</strong> <code>POST /rest/V1/order/pos</code></td>
+<td><strong>Response:</strong><br>- HTTP 404/200<br>- status: "error"<br>- message: "The product that was requested doesn't exist"<br><br><strong>Logs:</strong><br>- 2 records<br>- VALIDATE: status = 1<br>- ACTIVATE: status = 0<br>- external_error_message captured</td>
+</tr>
+<tr>
+<td><strong>SA-005</strong></td>
+<td><strong>Invalid Warehouse Code</strong></td>
+<td>Verify handling of invalid warehouse/location code</td>
+<td>1. Call Subscription Info API (success)<br>2. Call Activation API with invalid warehouse_code<br>3. Verify error response<br>4. Check logs</td>
+<td><strong>Step 2 (Activate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "warehouse_code": "INVALID_WH",&lt;br&gt;  "product_subscription": {&lt;br&gt;    "sku": "SUBMAC00026",&lt;br&gt;    "qty": 1,&lt;br&gt;    "super_attribute": {}&lt;br&gt;  }&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 2:</strong> <code>POST /rest/V1/order/pos</code></td>
+<td><strong>Response:</strong><br>- HTTP 400/200<br>- status: "error"<br>- message: "Invalid warehouse code"<br><br><strong>Logs:</strong><br>- ACTIVATE: status = 0<br>- external_error_message: "Invalid warehouse code"</td>
+</tr>
+<tr>
+<td><strong>SA-006</strong></td>
+<td><strong>Authentication Error - Invalid Token</strong></td>
+<td>Verify handling when Magento API token is invalid/expired</td>
+<td>1. Invalidate API token in configuration<br>2. Call Subscription Info API<br>3. Verify 401 error handling<br>4. Check logs and error email</td>
+<td><strong>Step 1 (Validate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "customer@test.com",&lt;br&gt;  "mobile_number": ""&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Response:</strong><br>- HTTP 401<br>- message: "The consumer isn't authorized to access %resources."<br><br><strong>Logs:</strong><br>- status = 0<br>- http_response_code: 401<br><br><strong>Email:</strong><br>- Error notification sent to configured recipients</td>
+</tr>
+<tr>
+<td><strong>SA-007</strong></td>
+<td><strong>Network Timeout During Validation</strong></td>
+<td>Verify handling of network timeout on validation API</td>
+<td>1. Simulate network delay/timeout<br>2. Call Subscription Info API<br>3. Verify timeout handling<br>4. Check logs</td>
+<td><strong>Step 1 (Validate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "customer@test.com",&lt;br&gt;  "mobile_number": ""&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Response:</strong><br>- Timeout after configured duration<br>- message: "Request timeout"<br><br><strong>Logs:</strong><br>- status = 0<br>- external_error_message: "Network timeout"</td>
+</tr>
+<tr>
+<td><strong>SA-008</strong></td>
+<td><strong>Network Timeout During Activation</strong></td>
+<td>Verify handling of network timeout on activation API</td>
+<td>1. Call Subscription Info API (success)<br>2. Simulate timeout on Activation API<br>3. Verify timeout handling<br>4. Check logs and email notification</td>
+<td><strong>Step 2 (Activate):</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 34,&lt;br&gt;  "warehouse_code": "WBOT01",&lt;br&gt;  "product_subscription": {&lt;br&gt;    "sku": "SUBMAC00026",&lt;br&gt;    "qty": 1,&lt;br&gt;    "super_attribute": {}&lt;br&gt;  }&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 2:</strong> <code>POST /rest/V1/order/pos</code></td>
+<td><strong>Response:</strong><br>- Timeout after configured duration<br><br><strong>Logs:</strong><br>- ACTIVATE: status = 0<br>- external_error_message: "Network timeout"<br><br><strong>Email:</strong><br>- Error notification sent</td>
+</tr>
+<tr>
+<td><strong>SA-009</strong></td>
+<td><strong>Sales Sync Activation - Success</strong></td>
+<td>Verify subscription activation triggered from iPad sales sync</td>
+<td>1. Create invoice on iPad POS with subscription product (producttype2 = 17)<br>2. Sync invoice to backend<br>3. Backend auto-triggers validation API<br>4. Backend auto-triggers activation API<br>5. Verify logs linked to invoice</td>
+<td><strong>Automatically generated from invoice:</strong><br>- customer_email from invoice<br>- customer_mobile from invoice<br>- product_code from subscription item<br>- warehouse_code from location</td>
+<td><strong>Auto-triggered:</strong><br><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code><br><strong>API 2:</strong> <code>POST /rest/V1/order/pos</code></td>
+<td><strong>Logs:</strong><br>- 2 records created<br>- Both linked to invoice_number<br>- transaction_reference = invoice_uuid<br>- terminal, location_code populated<br>- VALIDATE: status = 1<br>- ACTIVATE: status = 1</td>
+</tr>
+<tr>
+<td><strong>SA-010</strong></td>
+<td><strong>Sales Sync - Customer Already Subscribed</strong></td>
+<td>Verify sales sync handles existing subscription</td>
+<td>1. Create invoice for customer who already has active plan<br>2. Sync invoice to backend<br>3. Validation API returns existing plan_id<br>4. System skips activation<br>5. Check logs</td>
+<td>N/A - Automated from sales sync</td>
+<td><strong>Auto-triggered:</strong><br><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Logs:</strong><br>- 1 record (VALIDATE only)<br>- status = 1<br>- remark: "Customer already has active subscription (plan_id=110)"</td>
+</tr>
+<tr>
+<td><strong>SA-011</strong></td>
+<td><strong>Sales Sync - Activation Failed</strong></td>
+<td>Verify error email sent when sales sync activation fails</td>
+<td>1. Create invoice with subscription product<br>2. Sync invoice<br>3. Force activation to fail (invalid SKU)<br>4. Verify error email sent<br>5. Check logs</td>
+<td>N/A - Automated from sales sync</td>
+<td><strong>Auto-triggered:</strong><br><strong>API 1 &amp; 2</strong></td>
+<td><strong>Logs:</strong><br>- ACTIVATE: status = 0<br><br><strong>Email:</strong><br>- Subject: "NESPRESSO_MAGENTO_ACTIVATE_CUSTOMER_SUBSCRIPTION [FAILED] Reference: INV001_uuid"<br>- Body includes request, response, error details<br>- Sent to: <a href="mailto:errors@eleos.com">errors@eleos.com</a>, nespresso team</td>
+</tr>
+<tr>
+<td><strong>SA-012</strong></td>
+<td><strong>Transaction Log - All Fields Populated</strong></td>
+<td>Verify all relevant fields are logged correctly</td>
+<td>1. Complete successful activation flow<br>2. Query thirdparty_transaction_log<br>3. Verify all fields populated</td>
+<td>N/A</td>
+<td>Both APIs</td>
+<td><strong>Log Fields Verified:</strong><br>- app_type: "NESPRESSO_MAGENTO"<br>- operation_type: "VALIDATE"/"ACTIVATE"<br>- subtype: Full job name<br>- status: 1<br>- request: JSON string<br>- response: JSON string<br>- http_response_code: 200<br>- customer_id: Internal ID<br>- invoice_number: If from sales sync<br>- transaction_reference: UUID<br>- external_customer_id: Magento customer_id<br>- external_customer_email<br>- external_subscription_id: plan_id<br>- external_productcode: SKU<br>- location_code, terminal: If from sales sync<br>- created_date_time: Timestamp</td>
+</tr>
+<tr>
+<td><strong>SA-013</strong></td>
+<td><strong>Retry Failed Activation - Single Record</strong></td>
+<td>Verify retry functionality for single failed activation</td>
+<td>1. Create failed activation (log ID = 100)<br>2. Call retry API with logIds: [100]<br>3. Verify Magento API called again<br>4. Check log updated with retry info</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "LogIds": [100],&lt;br&gt;  "MaxRecords": 10,&lt;br&gt;  "DelayBetweenCalls": 1000&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br>- IsSuccess: true<br>- Message: "Retry completed: 1 attempted, 1 succeeded, 0 failed, 0 skipped"<br><br><strong>Log Updates:</strong><br>- status: 0 → 1<br>- retry_count: 0 → 1<br>- last_edit_date_time: updated<br>- remark: "RETRY_SUCCESS: 2025-12-10 10:30:00"</td>
+</tr>
+<tr>
+<td><strong>SA-014</strong></td>
+<td><strong>Retry Failed Activation - Batch</strong></td>
+<td>Verify retry functionality for multiple failed records</td>
+<td>1. Create 5 failed activations<br>2. Call retry API with all log IDs<br>3. Verify delay between calls<br>4. Check all logs updated</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "LogIds": [101, 102, 103, 104, 105],&lt;br&gt;  "MaxRecords": 10,&lt;br&gt;  "DelayBetweenCalls": 2000&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br>- Attempted: 5<br>- Each result in Data array<br><br><strong>Verification:</strong><br>- 2 second delay between each API call<br>- All logs updated with retry info<br>- Mixed success/failure possible</td>
+</tr>
+<tr>
+<td><strong>SA-015</strong></td>
+<td><strong>Retry Failed Activation - Date Range</strong></td>
+<td>Verify retry by date range filter</td>
+<td>1. Create failed activations over date range<br>2. Call retry API with startDate and endDate<br>3. Verify only records in range processed</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "StartDate": "2025-12-01T00:00:00",&lt;br&gt;  "EndDate": "2025-12-10T23:59:59",&lt;br&gt;  "MaxRecords": 50,&lt;br&gt;  "DelayBetweenCalls": 1000&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br>- Only records created between dates processed<br>- Summary shows count attempted</td>
+</tr>
+<tr>
+<td><strong>SA-016</strong></td>
+<td><strong>Retry - Invalid Log IDs</strong></td>
+<td>Verify handling of non-existent log IDs</td>
+<td>1. Call retry API with mix of valid and invalid IDs<br>2. Verify error messages for invalid IDs<br>3. Verify valid IDs still processed</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "LogIds": [100, 999, 101, 888],&lt;br&gt;  "MaxRecords": 10&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "Data": [&lt;br&gt;    {&lt;br&gt;      "IsSuccess": false,&lt;br&gt;      "Message": "Log ID 999 does not exist in database",&lt;br&gt;      "TransactionId": 999&lt;br&gt;    },&lt;br&gt;    {&lt;br&gt;      "IsSuccess": false,&lt;br&gt;      "Message": "Log ID 888 does not exist in database",&lt;br&gt;      "TransactionId": 888&lt;br&gt;    },&lt;br&gt;    // Valid IDs processed&lt;br&gt;  ]&lt;br&gt;}&lt;br&gt;</code></td>
+</tr>
+<tr>
+<td><strong>SA-017</strong></td>
+<td><strong>Retry - Wrong Operation Type</strong></td>
+<td>Verify retry skips non-ACTIVATE records</td>
+<td>1. Call retry API with mix of VALIDATE, REDEEM, and ACTIVATE IDs<br>2. Verify only ACTIVATE records processed<br>3. Check skip messages for others</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "LogIds": [1, 2, 6, 7],&lt;br&gt;  "MaxRecords": 10&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br>- Skipped messages for wrong types:<br>"Skipped: Record type is VALIDATE, only ACTIVATE operations can be retried"<br>- Only ACTIVATE records attempted</td>
+</tr>
+<tr>
+<td><strong>SA-018</strong></td>
+<td><strong>Retry - Already Successful Record</strong></td>
+<td>Verify retry skips records with status=1</td>
+<td>1. Call retry API with successful activation ID<br>2. Verify record skipped</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "LogIds": [50],&lt;br&gt;  "MaxRecords": 10&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "Data": [&lt;br&gt;    {&lt;br&gt;      "IsSuccess": false,&lt;br&gt;      "Message": "Skipped: Record status is 1 (success), only failed records (status=0) can be retried",&lt;br&gt;      "TransactionId": 50&lt;br&gt;    }&lt;br&gt;  ]&lt;br&gt;}&lt;br&gt;</code></td>
+</tr>
+<tr>
+<td><strong>SA-019</strong></td>
+<td><strong>Retry - No Filters Provided</strong></td>
+<td>Verify validation when neither logIds nor date range provided</td>
+<td>1. Call retry API with empty request<br>2. Verify validation error</td>
+<td><strong>Retry Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "MaxRecords": 10&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>Retry API:</strong> <code>POST /api/v1/nespresso/retry-failed-activations</code></td>
+<td><strong>Response:</strong><br>- HTTP 400<br>- Message: "EITHER LOG IDS OR DATE RANGE (START DATE + END DATE) MUST BE PROVIDED"</td>
+</tr>
+<tr>
+<td><strong>SA-020</strong></td>
+<td><strong>Mock Mode - Validation</strong></td>
+<td>Verify mock mode returns test data without calling Magento</td>
+<td>1. Enable mock mode in configuration<br>2. Call Subscription Info API<br>3. Verify mock data returned<br>4. Check log shows MOCK_MODE</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "email": "mocktest@test.com",&lt;br&gt;  "mobile_number": ""&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 1:</strong> <code>POST /rest/V1/customer/subscription</code></td>
+<td><strong>Response:</strong><br>- Mock data returned instantly<br>- customer_id: 1024<br>- plan_id: 2001<br><br><strong>Logs:</strong><br>- app_type: "NESPRESSO_MAGENTO_MOCK"<br>- external_param1: "MOCK_MODE"</td>
+</tr>
+<tr>
+<td><strong>SA-021</strong></td>
+<td><strong>Mock Mode - Activation</strong></td>
+<td>Verify mock mode activation without calling Magento</td>
+<td>1. Enable mock mode<br>2. Call Activation API<br>3. Verify mock success returned<br>4. Check log</td>
+<td><strong>Request:</strong><br><code>json&lt;br&gt;{&lt;br&gt;  "customer_id": 1024,&lt;br&gt;  "warehouse_code": "WBOT01",&lt;br&gt;  "product_subscription": {&lt;br&gt;    "sku": "TEST_SKU",&lt;br&gt;    "qty": 1,&lt;br&gt;    "super_attribute": {}&lt;br&gt;  }&lt;br&gt;}&lt;br&gt;</code></td>
+<td><strong>API 2:</strong> <code>POST /rest/V1/order/pos</code></td>
+<td><strong>Response:</strong><br>- status: "success"<br>- plan_id: 2001<br><br><strong>Logs:</strong><br>- app_type: "NESPRESSO_MAGENTO_MOCK"<br>- status: 1<br>- external_param1: "MOCK_MODE"</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="additional-verification-points">Additional Verification Points </h2>
+<h3 id="log-verification-checklist">Log Verification Checklist </h3>
+<p>For each test case, verify the following in <code>thirdparty_transaction_log</code>:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Record created with correct <code>app_type</code> (NESPRESSO_MAGENTO)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Correct <code>operation_type</code> (VALIDATE/ACTIVATE)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>subtype</code> contains full job name</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>status</code> reflects success (1) or failure (0)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>request</code> field contains complete JSON request</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>response</code> field contains complete JSON response</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>http_response_code</code> captured correctly</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>created_date_time</code> is accurate</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Customer fields populated (customer_id, external_customer_id, email)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> For sales sync: invoice_number, terminal, location_code populated</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> For failures: external_error_message populated</li>
+</ul>
+<h3 id="error-email-verification-checklist">Error Email Verification Checklist </h3>
+<p>For failure test cases, verify email contains:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Subject line with operation type and FAILED status</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Invoice reference (if from sales sync)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Complete request JSON</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Complete response JSON with error details</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Timestamp of failure</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Sent to correct recipients (<a href="mailto:errors@eleos.com">errors@eleos.com</a>, nespresso team)</li>
+</ul>
+<h3 id="retry-verification-checklist">Retry Verification Checklist </h3>
+<p>For retry test cases, verify:</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> Original log record updated (not new record created)</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>status</code> updated based on retry result</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>response</code> updated with new response</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>retry_count</code> incremented by 1</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>last_edit_date_time</code> updated to current timestamp</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox"> <code>remark</code> appended with "RETRY_SUCCESS" or "RETRY_FAILED" + timestamp</li>
+</ul>
+<hr>
+<h2 id="test-data-requirements">Test Data Requirements </h2>
+<h3 id="test-customers">Test Customers </h3>
+<table>
+<thead>
+<tr>
+<th>Customer Email</th>
+<th>Magento customer_id</th>
+<th>Has Active Plan?</th>
+<th>Plan ID</th>
+<th>Credits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="mailto:newcustomer@test.com">newcustomer@test.com</a></td>
+<td>34</td>
+<td>No</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="mailto:existing@test.com">existing@test.com</a></td>
+<td>42</td>
+<td>Yes</td>
+<td>110</td>
+<td>2000.0</td>
+</tr>
+<tr>
+<td><a href="mailto:testmagento321+pos1@gmail.com">testmagento321+pos1@gmail.com</a></td>
+<td>34</td>
+<td>Yes</td>
+<td>110</td>
+<td>2000.0</td>
+</tr>
+</tbody>
+</table>
+<h3 id="test-products">Test Products </h3>
+<table>
+<thead>
+<tr>
+<th>Product SKU</th>
+<th>Product Type</th>
+<th>Description</th>
+<th>Valid?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SUBMAC00026</td>
+<td>Subscription</td>
+<td>Valid subscription product</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>INVALID_SKU</td>
+<td>N/A</td>
+<td>Non-existent product</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h3 id="test-warehouses">Test Warehouses </h3>
+<table>
+<thead>
+<tr>
+<th>Warehouse Code</th>
+<th>Valid?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WBOT01</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>INVALID_WH</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="environment-setup">Environment Setup </h2>
+<h3 id="prerequisites-1">Prerequisites </h3>
+<ol>
+<li>
+<p><strong>Magento Configuration</strong></p>
+<ul>
+<li>API URL configured</li>
+<li>Valid API token</li>
+<li>Test customer accounts created</li>
+<li>Test subscription products created</li>
+</ul>
+</li>
+<li>
+<p><strong>Database</strong></p>
+<ul>
+<li><code>thirdparty_transaction_log</code> table with retry columns</li>
+<li>Indexes on operation_type, status, app_type, created_date_time</li>
+</ul>
+</li>
+<li>
+<p><strong>Email Configuration</strong></p>
+<ul>
+<li>SMTP settings configured</li>
+<li>Recipient list (<a href="mailto:errors@eleos.com">errors@eleos.com</a>, nespresso team)</li>
+<li>Test email sending works</li>
+</ul>
+</li>
+<li>
+<p><strong>Mock Mode</strong></p>
+<ul>
+<li>Mock mode flag in configuration</li>
+<li>Mock data handler configured</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="test-execution-notes">Test Execution Notes </h2>
+<h3 id="test-order">Test Order </h3>
+<ol>
+<li>Run happy path tests first (SA-001, SA-009)</li>
+<li>Run validation tests (SA-002, SA-003)</li>
+<li>Run error handling tests (SA-004 to SA-008)</li>
+<li>Run sales sync tests (SA-009 to SA-011)</li>
+<li>Run logging tests (SA-012)</li>
+<li>Run retry tests (SA-013 to SA-019)</li>
+<li>Run mock mode tests (SA-020, SA-021)</li>
+</ol>
+<h3 id="known-issues--edge-cases">Known Issues / Edge Cases </h3>
+<ul>
+<li>Network timeouts may need to be simulated using proxy tools</li>
+<li>Mock mode should be tested in isolated environment</li>
+<li>Retry tests should use dedicated test log records</li>
+</ul>
+<h3 id="performance-considerations">Performance Considerations </h3>
+<ul>
+<li>Retry API with large batch sizes should complete within reasonable time</li>
+<li>Delay between retry calls should be configurable</li>
+<li>Email sending should not block API response</li>
+</ul>
+</div>
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>
